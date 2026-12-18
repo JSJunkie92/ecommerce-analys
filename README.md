@@ -41,11 +41,6 @@ ecommerce-analysis/
    .venv\Scripts\Activate.ps1
    ```
 
-   **macOS/Linux**
-   ```bash
-   source .venv/bin/activate
-   ```
-
 6. Installera beroendena:
 
    ```bash
