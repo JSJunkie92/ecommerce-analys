@@ -97,3 +97,11 @@ Projektet är förberett för Python 3.11. Installera paketen med `python -m pip
 
 ## Begränsningar
 Analysen beskriver intäkter, inte vinst. Datasetet innehåller inte kostnader, marginaler, lagerstatus eller marknadsföringskostnader. Rekommendationerna ska därför ses som ett första beslutsunderlag och inte som färdiga lönsamhetsbedömningar.
+
+## Project setup
+
+The project is organized into separate folders for data, source code and notebooks.
+
+- `data/` contains the sales dataset.
+- `src/` contains Python functions for the analysis.
+- `notebooks/` contains the Jupyter notebook.
